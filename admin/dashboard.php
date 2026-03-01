@@ -19,7 +19,7 @@ $totalKegiatan = getTotalKegiatan($conn);
     <div class="sidebar">
         <h2>ADMIN</h2>
         <a href="dashboard.php">Dashboard</a>
-        <a href="users.php">Users</a>
+        <a href="users.php">Daftar User</a>
         <a href="kegiatan.php">Kegiatan</a>
         <a href="../auth/logout.php">Logout</a>
     </div>
